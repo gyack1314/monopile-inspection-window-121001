@@ -1,0 +1,2 @@
+{"id": "fixed-foot", "EI_nm2": 2250000000.0, "fixed_foot": true, "tip_load_n": 12000}
+{"id": "three-span", "EI_nm2": [2600000000.0, 2100000000.0, 1600000000.0], "fixed_foot": true, "tip_load_n": 12000}

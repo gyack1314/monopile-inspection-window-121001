@@ -1,0 +1,73 @@
+{
+  "length_m": 30,
+  "gravity_m_s2": 9.81,
+  "spans": [
+    {
+      "x_m": [
+        0,
+        9
+      ],
+      "EI_nm2": 2600000000.0,
+      "line_mass_kg_m": 1900
+    },
+    {
+      "x_m": [
+        9,
+        19
+      ],
+      "EI_nm2": 2100000000.0,
+      "line_mass_kg_m": 1550
+    },
+    {
+      "x_m": [
+        19,
+        30
+      ],
+      "EI_nm2": 1600000000.0,
+      "line_mass_kg_m": 1150
+    }
+  ],
+  "base": {
+    "translation_spring_n_m": 130000000.0,
+    "rotation_spring_nm_rad": 560000000.0
+  },
+  "tip_mass_kg": 4800,
+  "damping_per_s": 0.062,
+  "height_count": 24,
+  "duration_s": 120,
+  "forcing_rate_hz": 200,
+  "reference_grid_nodes": [
+    121,
+    241,
+    481
+  ],
+  "stations_m": [
+    1.25,
+    2.5,
+    3.75,
+    5.0,
+    6.25,
+    7.5,
+    8.75,
+    10.0,
+    11.25,
+    12.5,
+    13.75,
+    15.0,
+    16.25,
+    17.5,
+    18.75,
+    20.0,
+    21.25,
+    22.5,
+    23.75,
+    25.0,
+    26.25,
+    27.5,
+    28.75,
+    30.0
+  ],
+  "pier_capacity": 1,
+  "initial_displacement_m": 0.0,
+  "initial_velocity_m_s": 0.0
+}

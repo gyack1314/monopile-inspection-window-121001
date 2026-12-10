@@ -1,0 +1,36 @@
+[
+  {
+    "id": "hold-mode-1",
+    "length_m": 30,
+    "EI_nm2": 2250000000.0,
+    "line_mass_kg_m": 1500,
+    "left": "fixed",
+    "right": "free",
+    "tip_mass_kg": 0,
+    "damping_per_s": 0.1,
+    "initial_asset": "hold-mode-1.csv",
+    "load_n": 0,
+    "initial_scale_m": 0.012,
+    "reference_observables": [
+      "displacement_m",
+      "acceleration_m_s2"
+    ]
+  },
+  {
+    "id": "hold-mode-2",
+    "length_m": 30,
+    "EI_nm2": 2250000000.0,
+    "line_mass_kg_m": 1500,
+    "left": "fixed",
+    "right": "free",
+    "tip_mass_kg": 0,
+    "damping_per_s": 0.1,
+    "initial_asset": "hold-mode-2.csv",
+    "load_n": 0,
+    "initial_scale_m": 0.012,
+    "reference_observables": [
+      "displacement_m",
+      "acceleration_m_s2"
+    ]
+  }
+]
