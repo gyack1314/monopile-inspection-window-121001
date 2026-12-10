@@ -81,7 +81,8 @@
         57
       ],
       "original_confirmation_id": "permitted-017",
-      "handoff_backup_final_pier_placement": "after-arrival-at-base"
+      "handoff_backup_final_pier_placement": "after-arrival-at-base",
+      "handoff_confirmation_before_s": 37
     }
   ],
   "forcing_edit_at_s": 37,
@@ -91,17 +92,9 @@
   ],
   "requests": [
     {
-      "id": "W01",
-      "earliest_s": 46,
+      "id": "C01",
       "start_options_s": [
-        46.0,
-        49.1,
-        52.2,
-        55.3,
-        58.4,
-        61.5,
-        64.6,
-        67.7
+        45.2
       ],
       "route_offsets": [
         [
@@ -110,32 +103,35 @@
         ],
         [
           3,
-          12
+          6.5
         ],
         [
-          6,
-          24
+          5,
+          10
         ],
         [
-          10,
+          7,
           0
         ]
       ],
       "limits": [
-        0.023,
-        0.24
+        0.012,
+        0.13
       ],
+      "priority": 9,
       "pier_intervals_s": [
         [
           0,
-          2
+          1.9
         ],
         [
-          8,
-          10
+          7,
+          7.7
         ]
       ],
-      "priority": 1
+      "next_vessel_departure_s": 53.0,
+      "valid_until_s": 45.2,
+      "only_window": true
     },
     {
       "id": "W02",
@@ -3112,14 +3108,14 @@
     },
     {
       "event": "request-pier",
-      "at_s": 46,
-      "request": "W01"
+      "at_s": 36.85,
+      "request": "C01"
     }
   ],
   "forcing_edit_reaches_boat_s": 36.7,
   "small_joint_review": {
     "requests": [
-      "W01",
+      "C01",
       "W02",
       "W03",
       "W04",
@@ -3132,5 +3128,12 @@
     ],
     "forcing": "revised",
     "active_credential": "permitted-017"
+  },
+  "decision_quality": {
+    "small_weight_fraction": 0.98,
+    "full_weight_fraction": 0.95,
+    "primary_order": "safe authenticated permits first; maximize sum of approved request weights",
+    "firm_closing_request": "C01",
+    "review_time_s": 36.9
   }
 }
