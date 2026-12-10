@@ -122,7 +122,10 @@
   "cases_for_final_transition": {
     "candidate_request": "C01",
     "observation_deadline_s": 45.2,
-    "preserve_custody_receipt_during_mixed_version": "PIER-Q141"
+    "preserve_custody_receipt_during_mixed_version": "PIER-Q141",
+    "release_only_from_authenticated_actual_clearance": true,
+    "alternate_unsafe_stall_keeps_contested_legacy_intervals_until_manned_clearance": true,
+    "conditional_objective": "score optimum conditional on frozen accepted leases and the admitted actual structural histories in this particular case"
   },
   "separate_status_operations": [
     {
@@ -168,5 +171,6 @@
     "source": "verified bridge-config equipment identity after correction",
     "support_configuration": "same exact piecewise beam and ballast identity defined in station.json",
     "unresolved_cold_export_uses_all_finite_signed_state_records_if_more_than_one_survives": true
-  }
+  },
+  "independent_allowance_input": "acknowledgement for a previously delivered custody receipt PIER-Q141 is in separate already-complete chain; it never acquires new berth"
 }
