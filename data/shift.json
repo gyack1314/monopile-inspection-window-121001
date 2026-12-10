@@ -80,7 +80,8 @@
         53,
         57
       ],
-      "original_confirmation_id": "permitted-017"
+      "original_confirmation_id": "permitted-017",
+      "handoff_backup_final_pier_placement": "after-arrival-at-base"
     }
   ],
   "forcing_edit_at_s": 37,
@@ -3101,12 +3102,12 @@
   "operations": [
     {
       "event": "force-edit",
-      "at_s": 37,
+      "at_s": 36.7,
       "enabled_after_s": 37
     },
     {
       "event": "handoff-revalidation",
-      "at_s": 41,
+      "at_s": 36.9,
       "credential": "permitted-017"
     },
     {
@@ -3114,5 +3115,22 @@
       "at_s": 46,
       "request": "W01"
     }
-  ]
+  ],
+  "forcing_edit_reaches_boat_s": 36.7,
+  "small_joint_review": {
+    "requests": [
+      "W01",
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W07",
+      "W08",
+      "W09",
+      "W10"
+    ],
+    "forcing": "revised",
+    "active_credential": "permitted-017"
+  }
 }
