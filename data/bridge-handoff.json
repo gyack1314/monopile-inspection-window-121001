@@ -1,0 +1,172 @@
+{
+  "grip_and_return": {
+    "vessel": "support-evk2",
+    "platform": "turbine-93",
+    "plan": "permit-u17-retreat",
+    "submission_checkpoint_s": 36.9,
+    "request_rows": [
+      {
+        "identity": "first-contingency",
+        "path": "037.0",
+        "starts_s": 37,
+        "landing_s": 47,
+        "released_capacity_after_s": 49
+      },
+      {
+        "identity": "fallback",
+        "path": "037.5",
+        "starts_s": 37.5,
+        "landing_s": 47.22222222,
+        "released_capacity_after_s": 49.22222222
+      }
+    ],
+    "latest_slot_to_dispatch": "C01 at 45.2s",
+    "original_prior_return": [
+      53,
+      57
+    ],
+    "retained_authorization": {
+      "clock_sync_received_s": 36.87,
+      "lease_anchor_from_s": 0,
+      "authority": "shore-H142"
+    }
+  },
+  "operation_cases": [
+    {
+      "id": "early-path-taken",
+      "bridge_selected": "first-contingency",
+      "join_id": "evk2-114",
+      "authoritative_height_physical_s": 38,
+      "published_after_loss_at_s": 44.4
+    },
+    {
+      "id": "late-path-taken",
+      "bridge_selected": "fallback",
+      "join_id": "evk2-115",
+      "authoritative_height_physical_s": 38,
+      "published_after_loss_at_s": 44.4
+    },
+    {
+      "id": "mixed-clock-boat-copy",
+      "bridge_selected": "first-contingency",
+      "join_id": "evk2-116",
+      "authoritative_height_physical_s": 38,
+      "published_after_loss_at_s": 44.45
+    },
+    {
+      "id": "early-path-with-stop",
+      "bridge_selected": "first-contingency",
+      "join_id": "evk2-117",
+      "published_after_loss_at_s": 44.4,
+      "authoritative_height_physical_s": 38,
+      "actual_carriage_event": {
+        "detected_stall_after_handoff_s": [
+          37,
+          37.2
+        ],
+        "height_at_s38_m": 22.08,
+        "resumed_rate_m_s": -2.4
+      }
+    },
+    {
+      "id": "early-path-with-stop-other-elastic",
+      "bridge_selected": "first-contingency",
+      "join_id": "evk2-118",
+      "published_after_loss_at_s": 44.4,
+      "authoritative_height_physical_s": 38,
+      "matched_state": "rig-449-16",
+      "synchronized_boat_berthing_is_still_protected_until_cart_is_actually_recovered": true
+    }
+  ],
+  "target_authorities": {
+    "bridge": {
+      "roles": [
+        "actual route command",
+        "traveler position record"
+      ]
+    },
+    "boat": {
+      "roles": [
+        "shared pier approach reservation",
+        "passenger actual boarding"
+      ]
+    }
+  },
+  "earlier_meter_record": {
+    "vessel": "support-evk2",
+    "serial": "completed-qualification-run",
+    "id": "PIER-Q141",
+    "already_held_s": [
+      5,
+      14
+    ],
+    "safe_to_confirm_custody_without_new_lease": true
+  },
+  "report_requirement": {
+    "clock": "process receives after physical actions",
+    "keep_union_of_possible_active_leases_until_consistent_confirmations": true
+  },
+  "physical_interruption": {
+    "report_source_lost_from_s": 37.0,
+    "cache_rollover_before_s": 32,
+    "only_actual_pose_and_rate_from_signed_bridge_at_38": true,
+    "controller_restart_request_s": 44.3,
+    "next_pier_assignment_deadline_s": 45.2,
+    "no_reissue_prior_handoff_intent": true
+  },
+  "use_load_state": {
+    "shared_model_clock_s": 38.0,
+    "analytical_load_state_must_preserve_previous_excitation": true,
+    "separate_cart_track_is_not_same_quantity_as_elastic_displacement": true
+  },
+  "cases_for_final_transition": {
+    "candidate_request": "C01",
+    "observation_deadline_s": 45.2,
+    "preserve_custody_receipt_during_mixed_version": "PIER-Q141"
+  },
+  "separate_status_operations": [
+    {
+      "at_s": 44.3,
+      "id": "PIER-Q141",
+      "kind": "acknowledge-prior-custody-receipt",
+      "permit_health": "closed",
+      "new_pier_occupancy_s": 0
+    },
+    {
+      "at_s": 44.5,
+      "id": "C01",
+      "kind": "commit-private-next-dispatch",
+      "proposals_are_not actual approved": true
+    }
+  ],
+  "must_hold_during_radio_fault": {
+    "source": "paired-skiff-dispatchers",
+    "time_s": [
+      36.94,
+      44.4
+    ],
+    "unheard_control_candidates": [
+      "037.0",
+      "037.5",
+      "no handoff executed"
+    ],
+    "rights_to_close_existing_release_after_authoritative_pair": true
+  },
+  "fixture_load_record_start_s_by_mode": {
+    "normal": 0,
+    "cold_takeover": 38
+  },
+  "contract_cutoffs": {
+    "logical_time_for_qualification": [
+      "logical arrival 44.47",
+      "logical first occurrence 45.2"
+    ],
+    "wall_clock_limit_full_on_demand_after_qualification": "20 s measured CPU fixture; no simulator wait times counted",
+    "raw_loading_fixture_after_38": true
+  },
+  "qualification_model_after_portable_state": {
+    "source": "verified bridge-config equipment identity after correction",
+    "support_configuration": "same exact piecewise beam and ballast identity defined in station.json",
+    "unresolved_cold_export_uses_all_finite_signed_state_records_if_more_than_one_survives": true
+  }
+}

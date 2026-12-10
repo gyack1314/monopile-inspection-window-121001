@@ -1,0 +1,79 @@
+{
+  "load_records_before_s": 37.0,
+  "instrument_proxy": {
+    "two_digitizers": [
+      "first-campaign",
+      "handoff-campaign"
+    ],
+    "physical_clock_offset_window_ms": [
+      -1.5,
+      1.5
+    ],
+    "sensor_band_m_s2": 0.006,
+    "displacement_calibrated_error_m": 0.00012,
+    "unknown_spring_ratio_bounds": {
+      "common_multiplier_of_both_calibrated_supports": [
+        0.81,
+        1.15
+      ]
+    },
+    "unknown_tip_mass_kg": [
+      4550,
+      6400
+    ],
+    "common_clock_pulse_bounds_ms": [
+      -0.3,
+      0.3
+    ],
+    "unknown_velocity_phase_sign": "bounds in announced small offset; input and structural observations are always in their own clock",
+    "clock_convention": "digitizer read time = independent loading clock + applicable digitizer offset",
+    "window_digitizer_ids": {
+      "sweep-first": "first-campaign",
+      "sweep-revised": "handoff-campaign"
+    },
+    "common_clock_pulse_evidence": {
+      "emitter": "loading-console",
+      "pulse_proto": [
+        "spring-install-2",
+        "before-handoff"
+      ],
+      "relative_offset_relation": "none before independent pulse validation; stated bound applies independently to each digitizer",
+      "time_s_of_pulse_confirmed": 36.87
+    }
+  },
+  "reports": [
+    {
+      "id": "valid-length-history",
+      "publisher": "crew-ops",
+      "started_s": 0.0,
+      "vertical_station_calibration": "provided fixed station list",
+      "arrived_s": 36.76,
+      "asset": "valid-length-history.csv"
+    },
+    {
+      "id": "other-arrival-clock",
+      "publisher": "backup-source",
+      "started_s": 0.0,
+      "vertical_station_calibration": "provided fixed station list",
+      "arrived_s": 36.81,
+      "asset": "other-arrival-clock.csv"
+    }
+  ],
+  "crosscheck": {
+    "joint_records_claim_same_physical_control": true,
+    "independent_provenance_received_s": 36.87,
+    "approved_source_after_verification": "crew-ops",
+    "preserve_original_pier_on_incompatible_until_fixed": true,
+    "controller_supports_actual_release_sequence": true,
+    "registered_forcing_before_s": 37,
+    "may_not_use_independent_provenance_before_arrival": true,
+    "what_old_incompatible_plan_can_do": "leave physical retreat reservations held, record underdetermined actual eligibility until evidence arrives"
+  },
+  "activation": {
+    "unverified_before_arrival_does_not_displace_original": true,
+    "uncertainty_scope_described_by_physical_load_time_not_ingest_time": true
+  },
+  "scope": "Both of these probe bursts occurred before physical force edit at 37s. sweep-revised names a report batch, not load effective version.",
+  "robust_certificate_rule": "must qualify route for all coupled histories compatible with present signed evidence",
+  "late_received_alternative_s": 37.7
+}

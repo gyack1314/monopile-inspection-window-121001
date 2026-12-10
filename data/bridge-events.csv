@@ -1,0 +1,16 @@
+case,issuer,join_id,revision,received_s,actual_s,record,detail,clock_id,forcing_revision,evidence_record_id,source_lot
+early-path-taken,bridge,evk2-114,4,44.4,37.0,retreat-path,037.0,loading-2026-shift-B,30,rig-449-15,station-rig-verification-2
+early-path-taken,bridge,evk2-114,4,44.4,38.0,height-metres,21.6,loading-2026-shift-B,30,rig-449-15,station-rig-verification-2
+early-path-taken,boat,evk2-114,4,44.47,37.0,occupancy,47-49,loading-2026-shift-B,30,rig-449-15,station-rig-verification-2
+late-path-taken,bridge,evk2-115,4,44.4,37.5,retreat-path,037.5,loading-2026-shift-B,30,rig-449-15,station-rig-verification-2
+late-path-taken,bridge,evk2-115,4,44.4,38.0,height-metres,22.133333333,loading-2026-shift-B,30,rig-449-15,station-rig-verification-2
+late-path-taken,boat,evk2-115,4,44.47,37.5,occupancy,47.222222222-49.222222222,loading-2026-shift-B,30,rig-449-15,station-rig-verification-2
+mixed-clock-boat-copy,bridge,evk2-116,4,44.4,37.0,retreat-path,037.0,loading-2026-shift-B,30,rig-449-15,station-rig-verification-2
+mixed-clock-boat-copy,bridge,evk2-116,4,44.4,38.0,height-metres,21.6,loading-2026-shift-B,30,rig-449-15,station-rig-verification-2
+mixed-clock-boat-copy,boat,evk2-108,3,44.45,37.5,occupancy,47.222222222-49.222222222,loading-2026-shift-A,29,rig-449-14,superseded-run
+early-path-with-stop,bridge,evk2-117,4,44.4,37.0,retreat-path,037.0,loading-2026-shift-B,30,rig-449-15,station-rig-verification-2
+early-path-with-stop,bridge,evk2-117,4,44.4,38.0,height-metres,22.08,loading-2026-shift-B,30,rig-449-15,station-rig-verification-2
+early-path-with-stop,boat,evk2-117,4,44.47,37.0,occupancy,47.2-49.2,loading-2026-shift-B,30,rig-449-15,station-rig-verification-2
+early-path-with-stop-other-elastic,bridge,evk2-118,4,44.4,37.0,retreat-path,037.0,loading-2026-shift-B,30,rig-449-16,station-rig-verification-2
+early-path-with-stop-other-elastic,bridge,evk2-118,4,44.4,38.0,height-metres,22.08,loading-2026-shift-B,30,rig-449-16,station-rig-verification-2
+early-path-with-stop-other-elastic,boat,evk2-118,4,44.47,37.0,occupancy,47.2-49.2,loading-2026-shift-B,30,rig-449-16,station-rig-verification-2

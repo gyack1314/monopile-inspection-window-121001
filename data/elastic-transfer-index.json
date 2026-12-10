@@ -1,0 +1,75 @@
+{
+  "generated_as_independent_recorder_measurements": true,
+  "stale_state_joins_considered": true,
+  "state_alternatives": [
+    {
+      "asset": "steady-before-loss-elastic-state.csv",
+      "bridge_source_epoch": "rig-449-14",
+      "loading_time_s": 36.5,
+      "forcing_revision": 29,
+      "bytes": 5553,
+      "sha256": "b1760ef682618c8dd6eb02afc703e62e47c7a210d481c8ff1322d064bf6d109f",
+      "raw_force_before_s": null,
+      "valid_mass_provenance": "approval after source calibration",
+      "clock_id": "loading-2026-shift-B",
+      "source_lot": "station-rig-verification-2",
+      "provenance_kind": "digital checkpoint from independently qualified reference receiver",
+      "deterministic_export": true,
+      "reference_accelerations_represented_in_report_are_independent_check_not_uncertain_initial_modes": true
+    },
+    {
+      "asset": "after-edit-observed-elastic-state.csv",
+      "bridge_source_epoch": "rig-449-15",
+      "loading_time_s": 38.0,
+      "forcing_revision": 30,
+      "bytes": 5581,
+      "sha256": "1b2944fd05e0ec66d31a680313be37f33470044f8720f09baa9bb2a4b2945e1c",
+      "raw_force_before_s": 37.5,
+      "valid_mass_provenance": "approval after source calibration",
+      "clock_id": "loading-2026-shift-B",
+      "source_lot": "station-rig-verification-2",
+      "provenance_kind": "digital checkpoint from independently qualified reference receiver",
+      "deterministic_export": true,
+      "reference_accelerations_represented_in_report_are_independent_check_not_uncertain_initial_modes": true
+    },
+    {
+      "asset": "alternate-after-edit-elastic-state.csv",
+      "bridge_source_epoch": "rig-449-16",
+      "loading_time_s": 38.0,
+      "forcing_revision": 30,
+      "bytes": 5600,
+      "sha256": "3957a35d98fae0566ee3fb386ed0a77c9fa9ef67a09d09ce324ab540163b0360",
+      "raw_force_before_s": 37.5,
+      "valid_mass_provenance": "approval after source calibration",
+      "clock_id": "loading-2026-shift-B",
+      "source_lot": "station-rig-verification-2",
+      "provenance_kind": "digital checkpoint from independently qualified reference receiver",
+      "deterministic_export": true,
+      "reference_accelerations_represented_in_report_are_independent_check_not_uncertain_initial_modes": true
+    }
+  ],
+  "missing_coverage_requires_enclosure_or_block": true,
+  "versioned_receipt_objects_required": [
+    "bridge physical route and position",
+    "forcing approval",
+    "common-pier effective obligation"
+  ],
+  "cold_transfer": {
+    "first_force_rows_s": 38,
+    "initial_state_time_s": 38,
+    "archive_unavailable_on_cold": true,
+    "state_is_preserved_qualified_digital_record": true,
+    "state_contains_finite_whole_track_configurations": [
+      "rig-449-15",
+      "rig-449-16"
+    ],
+    "matching_fields": [
+      "bridge_source_epoch",
+      "loading_time_s",
+      "forcing_revision",
+      "source_lot",
+      "clock_id"
+    ],
+    "sampling_assumption": "exact benchmark states from the qualified recorder with decimal serialization; no inferred interval from these digital records"
+  }
+}

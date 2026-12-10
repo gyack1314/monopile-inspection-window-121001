@@ -1,0 +1,6 @@
+case,nonce,loading_clock_s,carriage_m,carriage_m_s,source_truth_available_s,force_record_from_s
+early-path-taken,evk2-114,38,21.6,-2.4,44.4,38
+late-path-taken,evk2-115,38,22.133333333,-2.4,44.4,38
+mixed-clock-boat-copy,evk2-116,38,21.6,-2.4,44.4,38
+early-path-with-stop,evk2-117,38,22.08,-2.4,44.4,38
+early-path-with-stop-other-elastic,evk2-118,38,22.08,-2.4,44.4,38
